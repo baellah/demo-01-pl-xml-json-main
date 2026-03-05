@@ -1,0 +1,11 @@
+<?xml version="1.0" ?>
+<retail>
+	<brand>Apple</brand>
+	<chip>Apple H2 Headphone chip</chip>
+	<color>White</color>
+	<connectivity>Bluetooth 5.3 wireless technology</connectivity>
+	<location>SM North EDSA</location>
+	<name>Airpods Pro 3</name>
+	<price>PHP14,990</price>
+	<stock>50</stock>
+</retail>

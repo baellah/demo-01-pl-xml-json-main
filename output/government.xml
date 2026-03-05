@@ -1,0 +1,18 @@
+<?xml version="1.0" ?>
+<government>
+	<advocacy>Good Governance</advocacy>
+	<age>57</age>
+	<color>Pink</color>
+	<education>Universidad de Sta. Isabel, University of the Philippines Diliman, San Beda University, University of Nueva Caceres</education>
+	<hometown>Naga, Philippines</hometown>
+	<name>Leni Robredo</name>
+	<party>Independent</party>
+	<position>President</position>
+	<prevRole>Vice President</prevRole>
+	<priority1>Anti-Corruption</priority1>
+	<priority2>Healthcare Access</priority2>
+	<priority3>Education Reform</priority3>
+	<priority4>Community Development</priority4>
+	<serviceyears>10</serviceyears>
+	<slogan>Angat Buhay Lahat</slogan>
+</government>

@@ -1,0 +1,13 @@
+<?xml version="1.0" ?>
+<banking>
+	<bid>00765123</bid>
+	<amount>PHP10000</amount>
+	<current>240000 Reform</current>
+	<date>19/02/2026</date>
+	<method>Over-the-counter</method>
+	<name>Bella Rodriguez</name>
+	<number>1123-098765</number>
+	<previous>250000</previous>
+	<transacType>Withdrawal</transacType>
+	<type>Savings</type>
+</banking>
